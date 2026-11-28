@@ -1,17 +1,17 @@
 class Spurt < Formula
   desc "Push-to-talk dictation powered by whisper.cpp"
   homepage "https://github.com/SuyashSapkal/spurt"
-  version "2.3.2"
+  version "2.4.0"
   license "BSD-2-Clause"
 
   on_macos do
-    url "https://github.com/SuyashSapkal/spurt/releases/download/v2.3.2/spurt-macos.zip"
-    sha256 "d8df7e7facad61d456254b3bfa0d2b8dcbde3e8a8cb481cf48e1e660cbd0a2c8"
+    url "https://github.com/SuyashSapkal/spurt/releases/download/v2.4.0/spurt-macos.zip"
+    sha256 "e53d52e7287c2d1edc7cfbb018ee348fee91f30aca7d22118eb64d40eb99a482"
   end
 
   on_linux do
-    url "https://github.com/SuyashSapkal/spurt/releases/download/v2.3.2/spurt-linux.zip"
-    sha256 "233b5e397cfb61083e145fe4cda7f472d37050a1de9c32969834d06f8246dd65"
+    url "https://github.com/SuyashSapkal/spurt/releases/download/v2.4.0/spurt-linux.zip"
+    sha256 "979292af67330a453fd7f6f31c8179fde924e40177dfa214a70e9c764355d0b9"
   end
 
   def install
@@ -19,6 +19,6 @@ class Spurt < Formula
   end
 
   test do
-    assert_match "spurt 2.3.2", shell_output("#{bin}/spurt --version")
+    assert_match "spurt 2.4.0", shell_output("#{bin}/spurt --version")
   end
 end
